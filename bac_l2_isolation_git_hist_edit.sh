@@ -1,0 +1,2 @@
+# Command to execute on main repo.
+git filter-repo --path bac_l2 --path bac_l7 --path logs/beacon_logs --path settings/beacon_manager_config.json --path snippets/bac_l2_tests --path snippets/serial_tests --path snippets/ops1955_tests
